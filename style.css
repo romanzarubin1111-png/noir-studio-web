@@ -388,3 +388,212 @@ footer p {
     scroll-behavior: auto !important;
   }
 }
+
+/* =========================
+   NØIR PORTFOLIO
+========================= */
+
+.portfolio-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.portfolio-heading p {
+  color: #777;
+  font-size: 9px;
+  letter-spacing: 2px;
+  max-width: 180px;
+  line-height: 1.8;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 35px 22px;
+  margin-top: 60px;
+}
+
+.project-card {
+  min-width: 0;
+  cursor: default;
+}
+
+.project-card:nth-child(3) {
+  grid-column: 1 / -1;
+}
+
+.project-visual {
+  position: relative;
+  min-height: 380px;
+  overflow: hidden;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform .4s ease;
+}
+
+.project-card:hover .project-visual {
+  transform: translateY(-7px);
+}
+
+.visual-number,
+.visual-mark {
+  position: absolute;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.visual-number {
+  top: 20px;
+  left: 22px;
+}
+
+.visual-mark {
+  bottom: 20px;
+  right: 22px;
+}
+
+.poster-visual {
+  background:
+    radial-gradient(ellipse at 75% 30%, #444 0%, transparent 45%),
+    linear-gradient(145deg, #242424, #050505 70%);
+  color: white;
+}
+
+.poster-content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.poster-content > span,
+.brand-content > span,
+.video-content > span {
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.poster-content strong {
+  font-size: clamp(42px, 7vw, 75px);
+  line-height: .85;
+  letter-spacing: -5px;
+}
+
+.poster-content small,
+.video-content small {
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.brand-visual {
+  background: #e8e8e8;
+  color: #090909;
+}
+
+.brand-content {
+  position: relative;
+}
+
+.brand-content strong {
+  display: block;
+  font-size: clamp(35px, 6vw, 65px);
+  line-height: .9;
+  letter-spacing: -4px;
+  margin-top: 20px;
+}
+
+.brand-symbol {
+  font-size: 100px;
+  font-weight: 800;
+  text-align: right;
+  line-height: 1;
+  margin-top: 15px;
+}
+
+.video-visual {
+  min-height: 430px;
+  background:
+    linear-gradient(110deg, transparent 40%, #555 41%, transparent 42%),
+    radial-gradient(circle at 75% 50%, #333, transparent 40%),
+    #080808;
+  color: white;
+}
+
+.video-content strong {
+  display: block;
+  font-size: clamp(45px, 8vw, 95px);
+  line-height: .9;
+  letter-spacing: -5px;
+  margin: 25px 0;
+}
+
+.video-line {
+  height: 1px;
+  width: 100%;
+  background: #777;
+  margin: 15px 0;
+}
+
+.project-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 18px;
+}
+
+.project-info h3 {
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.project-info p {
+  color: #777;
+  font-size: 11px;
+  margin-top: 7px;
+}
+
+.project-info > span {
+  color: #999;
+  font-size: 12px;
+}
+
+.portfolio-note {
+  margin-top: 45px;
+  color: #666;
+  font-size: 9px;
+  letter-spacing: 1px;
+  line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    margin-top: 40px;
+  }
+
+  .project-card:nth-child(3) {
+    grid-column: auto;
+  }
+
+  .project-visual {
+    min-height: 390px;
+  }
+
+  .video-visual {
+    min-height: 390px;
+  }
+
+  .portfolio-heading {
+    display: block;
+  }
+
+  .portfolio-heading p {
+    margin-top: 18px;
+    max-width: none;
+  }
+}
